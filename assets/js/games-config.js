@@ -88,7 +88,7 @@ window.ARCADE_CONFIG = {
     {
       id: "garden-frog",
       world: "pond",
-      status: "soon", // Change to "live" after uploading build/web/ into games/garden-frog/
+      status: "live", // Change to "live" after uploading build/web/ into games/garden-frog/
       onlineUrl: "games/garden-frog/",
       releaseTag: "garden-frog-v1.1",
       releaseFile: "GardenFrogHopper_PC_v1.1_VoiceEdition.zip",
