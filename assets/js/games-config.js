@@ -27,7 +27,7 @@ window.ARCADE_CONFIG = {
     {
       id: "ocean-frenzy",
       world: "ocean",
-      status: "soon", // Change to "live" after uploading build/web/ into games/ocean-frenzy/
+      status: "live", // Change to "live" after uploading build/web/ into games/ocean-frenzy/
       onlineUrl: "games/ocean-frenzy/",
       releaseTag: "ocean-frenzy-v1.0",
       releaseFile: "OceanFrenzy_PC_Repack.zip",
