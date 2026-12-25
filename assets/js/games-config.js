@@ -208,7 +208,7 @@ window.ARCADE_CONFIG = {
     {
       id: "sky-chomp",
       world: "sky",
-      status: "soon", // Change to "live" after uploading build/web/ into games/sky-chomp/
+      status: "live", // Change to "live" after uploading build/web/ into games/sky-chomp/
       onlineUrl: "games/sky-chomp/",
       releaseTag: "sky-chomp-v1.0",
       releaseFile: "SkyChomp_PC_v1.0.zip",
