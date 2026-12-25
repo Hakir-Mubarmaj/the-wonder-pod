@@ -148,7 +148,7 @@ window.ARCADE_CONFIG = {
     {
       id: "rainbow-caterpillar",
       world: "garden",
-      status: "soon", // Change to "live" after uploading build/web/ into games/rainbow-caterpillar/
+      status: "live", // Change to "live" after uploading build/web/ into games/rainbow-caterpillar/
       onlineUrl: "games/rainbow-caterpillar/",
       releaseTag: "rainbow-caterpillar-v1.0",
       releaseFile: "RainbowCaterpillar_PC_v1.0.zip",
