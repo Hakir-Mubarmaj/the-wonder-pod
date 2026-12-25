@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oops! Page Hopped Away — The Wonder Pod</title>
+  <link rel="icon" type="image/svg+xml" href="/the-wonder-pod/assets/img/logo-wonder-pod.svg" />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@700;800&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      text-align: center;
+      font-family: "Nunito", "Trebuchet MS", system-ui, sans-serif;
+      background: linear-gradient(180deg, #7ed6ff 0%, #d8f5ff 55%, #fff8dc 100%);
+      color: #164e63;
+    }
+    .card {
+      max-width: 480px;
+      width: 100%;
+      background: #ffffff;
+      border: 5px solid #ffffff;
+      border-radius: 32px;
+      padding: 36px 28px;
+      box-shadow: 0 12px 0 rgba(14, 165, 233, 0.2), 0 24px 48px rgba(14, 80, 120, 0.16);
+    }
+    .emoji {
+      font-size: 4.5rem;
+      display: inline-block;
+      animation: hop 1.8s ease-in-out infinite;
+    }
+    h1 {
+      font-family: "Fredoka", "Trebuchet MS", sans-serif;
+      font-size: 2rem;
+      margin: 10px 0 8px;
+    }
+    p {
+      margin: 0 0 22px;
+      color: #475569;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      font-family: "Fredoka", sans-serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #ffffff;
+      background: linear-gradient(180deg, #4ae388 0%, #22c55e 100%);
+      padding: 14px 28px;
+      border-radius: 999px;
+      box-shadow: 0 6px 0 #15803d;
+    }
+    .btn:active { transform: translateY(3px); box-shadow: 0 2px 0 #15803d; }
+    @keyframes hop {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-14px); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <span class="emoji">🐸</span>
+    <h1>Oops! This page hopped away!</h1>
+    <p>Let's jump right back to the games and pick a fun world to play.</p>
+    <a class="btn" id="homeBtn" href="./">🏠 Back to The Wonder Pod</a>
+  </div>
+  <script>
+    // Works nicely both on username.github.io/ and username.github.io/repo-name/
+    (function () {
+      var parts = window.location.pathname.split("/").filter(Boolean);
+      var btn = document.getElementById("homeBtn");
+      if (window.location.hostname.endsWith("github.io") && parts.length >= 1) {
+        btn.href = "/" + parts[0] + "/";
+      } else {
+        btn.href = "/";
+      }
+    })();
+  </script>
+</body>
+</html>

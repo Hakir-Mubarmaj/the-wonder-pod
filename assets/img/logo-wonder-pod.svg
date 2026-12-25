@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="The Wonder Pod Logo">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <radialGradient id="podGlow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFFDE7" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#BAE6FD" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="podShell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="48%" stop-color="#E0F7FF"/>
+      <stop offset="100%" stop-color="#93C5FD"/>
+    </linearGradient>
+    <linearGradient id="podBase" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF7A59"/>
+      <stop offset="50%" stop-color="#FF5D8F"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <linearGradient id="starGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF08A"/>
+      <stop offset="55%" stop-color="#FFD43B"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6EE7B7"/>
+      <stop offset="100%" stop-color="#16A34A"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded Toybox App Badge -->
+  <rect x="20" y="20" width="472" height="472" rx="124" fill="url(#bgSky)" stroke="#FFFFFF" stroke-width="18"/>
+  <circle cx="256" cy="264" r="196" fill="url(#podGlow)"/>
+
+  <!-- Rainbow Wonder Arc behind Pod -->
+  <path d="M 102 276 A 154 154 0 0 1 410 276" fill="none" stroke="#FF5D8F" stroke-width="16" stroke-linecap="round" opacity="0.9"/>
+  <path d="M 122 278 A 134 134 0 0 1 390 278" fill="none" stroke="#FFD43B" stroke-width="16" stroke-linecap="round" opacity="0.92"/>
+  <path d="M 142 280 A 114 114 0 0 1 370 280" fill="none" stroke="#4ADE80" stroke-width="16" stroke-linecap="round" opacity="0.92"/>
+
+  <!-- Cute Sprout Leaves on Top of Pod -->
+  <path d="M 256 128 C 244 82, 198 66, 174 88 C 194 116, 224 134, 256 128 Z" fill="url(#leafGrad)" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M 256 128 C 268 78, 316 62, 342 86 C 320 116, 288 134, 256 128 Z" fill="url(#leafGrad)" stroke="#FFFFFF" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Glowing Glass Wonder Pod Body -->
+  <ellipse cx="256" cy="272" rx="122" ry="132" fill="url(#podShell)" stroke="#FFFFFF" stroke-width="12"/>
+  <!-- Soft Glass Highlight -->
+  <path d="M 176 226 C 184 176, 218 156, 252 154" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" opacity="0.88"/>
+
+  <!-- Colorful Pod Rim / Base Cup -->
+  <path d="M 140 318 C 170 342, 342 342, 372 318 C 362 378, 314 410, 256 410 C 198 410, 150 378, 140 318 Z" fill="url(#podBase)" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Little Glowing Pod Porthole Dots -->
+  <circle cx="206" cy="364" r="10" fill="#FFE066"/>
+  <circle cx="256" cy="374" r="12" fill="#FFFFFF"/>
+  <circle cx="306" cy="364" r="10" fill="#6EE7B7"/>
+
+  <!-- Smiling Golden Wonder Star inside the Pod -->
+  <path d="M 256 172 L 278 218 L 328 224 L 291 258 L 301 308 L 256 283 L 211 308 L 221 258 L 184 224 L 234 218 Z"
+        fill="url(#starGold)" stroke="#FFFFFF" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Cute Eyes & Rosy Cheeks -->
+  <circle cx="238" cy="242" r="8.5" fill="#2B2118"/>
+  <circle cx="274" cy="242" r="8.5" fill="#2B2118"/>
+  <circle cx="241" cy="239" r="3" fill="#FFFFFF"/>
+  <circle cx="277" cy="239" r="3" fill="#FFFFFF"/>
+  <ellipse cx="224" cy="254" rx="8" ry="5" fill="#FF7A9E" opacity="0.72"/>
+  <ellipse cx="288" cy="254" rx="8" ry="5" fill="#FF7A9E" opacity="0.72"/>
+  <path d="M 244 258 Q 256 271 268 258" fill="none" stroke="#2B2118" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Twinkling Sparkles -->
+  <path d="M 106 142 L 114 162 L 134 170 L 114 178 L 106 198 L 98 178 L 78 170 L 98 162 Z" fill="#FFF3B0"/>
+  <path d="M 404 134 L 410 150 L 426 156 L 410 162 L 404 178 L 398 162 L 382 156 L 398 150 Z" fill="#FFFFFF"/>
+  <circle cx="394" cy="348" r="9" fill="#FFF3B0" opacity="0.9"/>
+  <circle cx="116" cy="344" r="7" fill="#FFFFFF" opacity="0.85"/>
+</svg>

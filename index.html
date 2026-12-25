@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wonder Pod — Fun &amp; Safe Kids Games</title>
+  <meta name="description" content="A bright, free, ad-free kids game arcade featuring Ocean Frenzy, Garden Frog Hopper, Rainbow Caterpillar, and Sky Chomp — play online or download for PC!" />
+  <link rel="icon" href="assets/img/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo-wonder-pod.svg" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/img/favicon-64.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <meta name="theme-color" content="#0ea5e9" />
+
+  <!-- High-Res Social Share Preview (Facebook, WhatsApp, Discord, Twitter/X) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="The Wonder Pod — Fun &amp; Safe Kids Games" />
+  <meta property="og:description" content="Jump, swim, munch &amp; soar! Play Ocean Frenzy, Garden Frog Hopper, Rainbow Caterpillar &amp; Sky Chomp online or download for PC." />
+  <meta property="og:url" content="https://hakir-mubarmaj.github.io/the-wonder-pod/" />
+  <meta property="og:image" content="https://hakir-mubarmaj.github.io/the-wonder-pod/assets/img/og-wonder-pod.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Wonder Pod — Fun &amp; Safe Kids Games" />
+  <meta name="twitter:description" content="Free, ad-free kids game arcade hosted on GitHub Pages." />
+  <meta name="twitter:image" content="https://hakir-mubarmaj.github.io/the-wonder-pod/assets/img/og-wonder-pod.png" />
+
+  <!-- Rounded kid-friendly fonts (EN + Bangla) with graceful system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Hind+Siliguri:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body id="top">
+  <!-- Playful drifting sky backdrop -->
+  <div class="sky-backdrop" aria-hidden="true">
+    <div class="sun-glow"></div>
+    <div class="cloud cloud-1"></div>
+    <div class="cloud cloud-2"></div>
+    <div class="cloud cloud-3"></div>
+    <span class="floater floater-1">✨</span>
+    <span class="floater floater-2">🫧</span>
+    <span class="floater floater-3">🍃</span>
+    <span class="floater floater-4">⭐</span>
+  </div>
+
+  <div class="site-shell">
+    <!-- Sticky Toybox Navbar -->
+    <header class="site-header">
+      <nav class="nav-bar" aria-label="Primary navigation">
+        <a class="brand" href="#top">
+          <img class="brand-icon" src="assets/img/logo-wonder-pod.svg" alt="The Wonder Pod logo" width="46" height="46" />
+          <span class="brand-text">
+            <span class="brand-title">The Wonder Pod</span>
+            <span class="brand-sub" data-i18n="brandSub">Kids Game World</span>
+          </span>
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="#games" data-i18n="navGames">Games</a></li>
+          <li><a href="#how-to-play" data-i18n="navHow">How to Play</a></li>
+          <li><a href="#parents" data-i18n="navParents">For Parents</a></li>
+        </ul>
+
+        <div class="nav-tools">
+          <button type="button" class="tool-pill" id="soundToggle" aria-pressed="true">
+            🔊 <span>SFX On</span>
+          </button>
+          <button type="button" class="tool-pill" id="langToggle" aria-label="Switch language">
+            🌐 <span>বাংলা</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero container">
+        <div class="hero-badge">
+          <span>🌟</span>
+          <span data-i18n="heroBadge">Free • Safe • No Ads</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span data-i18n="heroTitlePrefix">Jump, Swim, Munch &amp; </span><span class="hl-rainbow" data-i18n="heroTitleHighlight">Soar!</span>
+        </h1>
+
+        <p class="hero-desc" data-i18n="heroDesc">
+          Welcome to The Wonder Pod! Pick a colorful friend, play straight inside your browser, or download the offline PC version anytime.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#games" class="btn btn-sun btn-lg" data-i18n="heroBtnPlay">🎮 Pick a Game</a>
+          <a href="#how-to-play" class="btn btn-cream btn-lg" data-i18n="heroBtnHow">✨ How It Works</a>
+        </div>
+
+        <div class="trust-chips">
+          <span class="trust-chip">✅ <span data-i18n="chipFree">100% Free</span></span>
+          <span class="trust-chip">🛡️ <span data-i18n="chipNoAds">No Ads or Pop-ups</span></span>
+          <span class="trust-chip">🎈 <span data-i18n="chipNoLogin">No Sign-Up Needed</span></span>
+          <span class="trust-chip">🗣️ <span data-i18n="chipVoices">Bangla &amp; English Frog!</span></span>
+        </div>
+
+        <!-- Real game heroes floating together -->
+        <div class="mascot-parade" aria-label="Game worlds showcase">
+          <a href="#games" class="mascot-tile" data-filter-target="ocean">
+            <div class="mascot-img-wrap">
+              <img src="assets/img/hero-ocean.png" alt="Ocean Frenzy fish hero" />
+            </div>
+            <span class="mascot-label mascot-ocean" data-i18n="mascotOcean">Ocean</span>
+          </a>
+          <a href="#games" class="mascot-tile" data-filter-target="pond">
+            <div class="mascot-img-wrap">
+              <img src="assets/img/hero-frog.png" alt="Garden Frog Hopper hero" />
+            </div>
+            <span class="mascot-label mascot-pond" data-i18n="mascotPond">Pond</span>
+          </a>
+          <a href="#games" class="mascot-tile" data-filter-target="garden">
+            <div class="mascot-img-wrap">
+              <img src="assets/img/hero-caterpillar.png" alt="Rainbow Caterpillar hero" />
+            </div>
+            <span class="mascot-label mascot-garden" data-i18n="mascotGarden">Garden</span>
+          </a>
+          <a href="#games" class="mascot-tile" data-filter-target="sky">
+            <div class="mascot-img-wrap">
+              <img src="assets/img/hero-sky.png" alt="Sky Chomp baby dragon hero" />
+            </div>
+            <span class="mascot-label mascot-sky" data-i18n="mascotSky">Sky</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Games Shelf -->
+      <section class="section container" id="games">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="gamesKicker">4 Cute Worlds</span>
+          <h2 class="section-title" data-i18n="gamesTitle">Choose Your Adventure!</h2>
+          <p class="section-sub" data-i18n="gamesSub">
+            Click any game card to play online in your browser or grab the PC version.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter games by world">
+          <button type="button" class="filter-pill active" data-filter="all" data-i18n="filterAll">🌈 All 4 Games</button>
+          <button type="button" class="filter-pill" data-filter="ocean" data-i18n="filterOcean">🐠 Ocean</button>
+          <button type="button" class="filter-pill" data-filter="pond" data-i18n="filterPond">🐸 Pond</button>
+          <button type="button" class="filter-pill" data-filter="garden" data-i18n="filterGarden">🐛 Garden</button>
+          <button type="button" class="filter-pill" data-filter="sky" data-i18n="filterSky">🐉 Sky</button>
+        </div>
+
+        <div class="games-grid" id="gamesGrid" aria-live="polite">
+          <!-- Rendered cleanly by assets/js/app.js from assets/js/games-config.js -->
+        </div>
+      </section>
+
+      <!-- Explorer Sticker Reward Shelf -->
+      <section class="section container" aria-label="Sticker collection">
+        <div class="sticker-card">
+          <div class="sticker-info">
+            <h3>🏅 <span data-i18n="stickerTitle">My Explorer Stickers</span></h3>
+            <p data-i18n="stickerSub">Tap a game to play or download and collect all 4 stickers!</p>
+          </div>
+          <div class="sticker-slots" id="stickerSlots"></div>
+        </div>
+      </section>
+
+      <!-- How to Play -->
+      <section class="section container" id="how-to-play">
+        <div class="section-head">
+          <span class="section-kicker" data-i18n="howKicker">Super Simple</span>
+          <h2 class="section-title" data-i18n="howTitle">How to Play in 3 Easy Steps</h2>
+          <p class="section-sub" data-i18n="howSub">Made simple for little hands and big smiles.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <span class="step-emoji">🎯</span>
+            <h3 data-i18n="step1Title">Pick a World</h3>
+            <p data-i18n="step1Text">Choose Ocean, Pond, Garden, or Sky — whichever friend looks most fun today!</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <span class="step-emoji">⌨️</span>
+            <h3 data-i18n="step2Title">Tap, Move or Hop</h3>
+            <p data-i18n="step2Text">Use Arrow keys, WASD, or your mouse to swim, hop, munch fruits, and fly safely.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <span class="step-emoji">🏆</span>
+            <h3 data-i18n="step3Title">Grow &amp; Collect Stars</h3>
+            <p data-i18n="step3Text">Grab golden treats, unlock power-ups, and beat your own high score!</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Parents & Safety Corner -->
+      <section class="section container" id="parents">
+        <div class="parents-panel">
+          <div class="section-head" style="margin-bottom:0;">
+            <span class="section-kicker" data-i18n="parentsKicker">Safe &amp; Cozy</span>
+            <h2 class="section-title" data-i18n="parentsTitle">Made for Kids, Trusted by Parents</h2>
+          </div>
+
+          <div class="parents-grid">
+            <div class="safe-item">
+              <span class="safe-icon">🚫</span>
+              <h4 data-i18n="safe1Title">Zero Ads</h4>
+              <p data-i18n="safe1Text">No ad banners, no pop-ups, and no surprise purchases anywhere.</p>
+            </div>
+            <div class="safe-item">
+              <span class="safe-icon">🔒</span>
+              <h4 data-i18n="safe2Title">No Accounts</h4>
+              <p data-i18n="safe2Text">Zero sign-up, zero personal data collected. Stickers stay in this browser.</p>
+            </div>
+            <div class="safe-item">
+              <span class="safe-icon">🎧</span>
+              <h4 data-i18n="safe3Title">Gentle Audio</h4>
+              <p data-i18n="safe3Text">Every game has a quick Mute key [M], and our frog speaks Bangla &amp; English!</p>
+            </div>
+            <div class="safe-item">
+              <span class="safe-icon">💻</span>
+              <h4 data-i18n="safe4Title">Browser &amp; PC</h4>
+              <p data-i18n="safe4Text">Play online with Pygbag web builds or download offline Windows editions.</p>
+            </div>
+          </div>
+
+          <p class="parents-note" data-i18n="parentsNote">
+            Tip for Parents: Web versions run smoothly on desktop browsers (Chrome, Edge, Firefox) with keyboard or mouse. On older laptops, the offline PC download runs even faster!
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Rolling Meadow Wave Divider -->
+    <svg class="footer-wave" viewBox="0 0 1440 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M0 64C120 18 280 12 420 52C560 92 700 102 880 56C1060 10 1240 20 1440 68V120H0V64Z" fill="#67d27e"/>
+      <path d="M0 84C180 42 360 44 540 76C720 108 920 104 1120 66C1260 40 1360 46 1440 74V120H0V84Z" fill="#43b868"/>
+    </svg>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <img src="assets/img/logo-wonder-pod.svg" alt="" width="30" height="30" style="border-radius:8px;" />
+          <span>The Wonder Pod</span>
+        </div>
+        <div class="footer-links">
+          <a href="#top" data-i18n="footerTop">Back to Top ↑</a>
+          <a href="#games" data-i18n="navGames">Games</a>
+          <a href="#parents" data-i18n="navParents">For Parents</a>
+          <a href="https://github.com/Hakir-Mubarmaj" target="_blank" rel="noopener">GitHub (@Hakir-Mubarmaj)</a>
+          <a href="https://github.com/Hakir-Mubarmaj/the-wonder-pod/releases" id="footerRepoLink" target="_blank" rel="noopener" data-i18n="footerRepo">GitHub Releases</a>
+        </div>
+        <p class="footer-copy" data-i18n="footerCopy">
+          © 2026 The Wonder Pod • Handcrafted kid-safe games hosted on GitHub Pages.
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Interactive Game Guide Modal -->
+  <div class="modal-backdrop" id="gameModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close guide">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Friendly Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/games-config.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
